@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Horas de Trabalho</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSSs -->
+    <link rel="stylesheet" href="assets/css/normalize-reset.css" type="text/css"/>
+    <link rel="stylesheet" href="assets/css/style.css" type="text/css"/>
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.png" type="image/x-icon"/>
+</head>
+<body>
+    <!-- Header -->
+    <header><h1>Horas de Trabalho</h1></header>
+    <main class="container">
+        <!-- Dark background to modals -->
+        <div class="darkFocus"></div>
+        <!-- Timer controls -->
+        <section class="timeControls">
+            <!-- Timer Display -->
+            <div class="nowDate" title="Data de Hoje">. .</div>
+            <div class="time">00:00:00</div>
+            <!-- Buttons -->
+            <div class="controls">
+                <div class="btn start active">
+                    <img src="assets/images/play.svg" alt="Iniciar Contagem" title="Iniciar Contagem">
+                </div>
+                <div class="btn pause" data-on="on">
+                    <img src="assets/images/pause.svg" alt="Iniciar Contagem" title="Pausar Contagem">
+                </div>
+                <div class="btn stop">
+                    <img src="assets/images/stop.svg" alt="Iniciar Contagem" title="Parar Contagem">
+                </div>
+            </div>
+            <!-- Save Description Box Modal -->
+            <div class="descriptionBox">
+                <div class="top">
+                    <h3>O que foi realizado?</h3>
+                    <button class="closeBtn close" title="Fechar Janela">X</button>
+                </div>                
+                <form action="">
+                    <textarea name="desc" id="userTaskDesc" autofocus placeholder="Digite o seu progresso..."></textarea>
+                </form>
+                <div class="btnWrapper">
+                    <button class="saveBtn save">Salvar</button>
+                </div>
+                <!-- Discard Work Model Box-->
+                <div class="discard">
+                    <div class="top">
+                        <h3>Tem certeza que deseja descartar esse trabalho?</h3>
+                    </div>
+                    <div class="btnWrapper">
+                        <button class="saveBtn" id="backToSaving">Salvar</button>
+                        <button class="discardBtn">Descartar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- History -->
+        <section>
+            <!-- Open/Close button -->
+            <div class="openHistoryWrapperBtn">
+                <button class="openHistoryBtn">Abrir Histórico</button>
+            </div>
+            <!-- History Modal Box -->
+            <div class="historyWrapper">
+                <div class="history">
+                    <!-- Close Modal Box -->
+                    <button class="closeBtn closeHistory" title="Fechar Janela">X</button>
+                    <!-- Title -->
+                    <div class="historyTitleWrapper">
+                        <h2>Minhas Horas de Trabalho</h2>
+                        <!-- Selection of the year -->
+                        <form class="selectYear" action="">
+                            <select name="year" id="year">
+                                <option id="defaultYear" value="2022">2022</option>
+                                <option value="2023">2023</option>
+                            </select>
+                        </form>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="12-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">Dez</h3>
+                                <span class="totalMonthWork">(13h30min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="12-22">
+                            <div class="workDay">
+                                <span class="day">Segunda-Feira</span>
+                                <span class="dayDate"><small>22/11/22</small></span>
+                                <span class="totalWorkTime"><strong>2h08min</strong></span>
+                            </div>
+                            <div class="works">
+                                <div class="workDetails">
+                                    <div>
+                                        <span>12:00 - 13:00</span>
+                                        <span>Projeto Horas de Trabalho - Página de histórico</span>
+                                    </div>
+                                    <div class="moreOptions"><img src="assets/images/more-vert.svg" alt="Mais Opções" title="Mais Opções"></div>
+                                </div>
+                                <div class="workDetails">
+                                    <div>
+                                        <span>14:00 - 15:08</span>
+                                        <span>Projeto Horas de Trabalho - Página Sobre</span>
+                                    </div>
+                                    <div class="moreOptions"><img src="assets/images/more-vert.svg" alt="Mais Opções" title="Mais Opções"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="11-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">Nov</h3>
+                                <span class="totalMonthWork">(24h25min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="11-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                    <!-- Month -->
+                    <div class="monthHistory">  
+                        <!-- Month title Open/Close -->
+                        <div class="monthHistoryTitle" data-id="10-22">
+                            <div class="titleWrapper">
+                                <h3 class="monthName">OUT</h3>
+                                <span class="totalMonthWork">(31h09min)</span>
+                            </div>
+                            <img class="arrow" src="assets/images/open-arrow.png" alt="Abrir Histórico" title="Abrir Histórico">
+                        </div>
+                        <!-- Month Registers -->
+                        <div class="register" data-id="10-22">
+                            ...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Script -->
+    <script type="module" src="assets/js/script.js"></script>
+</body>
+</html>

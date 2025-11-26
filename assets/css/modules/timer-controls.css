@@ -1,0 +1,78 @@
+/* Timer Controls */
+.timeControls {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 400px;
+}
+
+/* Display */
+.nowDate {
+
+    font-size: 14px;
+    color: var(--white);
+    font-weight: 600;
+    background-color: transparent;
+    width: fit-content;
+    border: 2px solid var(--white);
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin-bottom: 50px;
+}
+
+.time {
+
+    font-size: 25px;
+    text-align: center;
+    color: var(--green);
+}
+
+
+/* Buttons */
+.controls {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+
+    width: 80px;
+    height: 80px;
+    margin: 30px 20px 0px;
+    border-radius: 50%;
+    background-color: var(--white);
+    display: none;  /* flex */
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.btn img {
+
+    width: 50px;
+    transform: scale(0.85);
+    transition: all .3s ease;
+}
+
+.btn.active {
+    display: flex;
+}
+
+.disable {
+    animation: fadeOUT .4s ease;
+}
+
+.btn.start {
+    width: 90px;
+    height: 90px;
+}
+
+.btn.start img {
+    width: 60px;
+}
+
+.btn.stop {
+    background-color: var(--red);
+    border: 1px solid #000;
+}

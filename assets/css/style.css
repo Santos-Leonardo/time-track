@@ -1,0 +1,5 @@
+/* Imports CSS stylesheet */
+@import "./modules/general.css";
+@import "./modules/timer-controls.css";
+@import "./modules/work-save-modals.css";
+@import "./modules/history.css";
